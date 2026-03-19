@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vape-Scan Celing X</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+ <div>
+<header>
+    <h1><img src="IMG-20260219-WA0032-removebg-preview.png" width="500x500"></h1>
+    <p>Sistema Inteligente de Detección de Vapor en Escuelas Principalmente en los baños</p>
+</header>
+
+<nav>
+    <button onclick="mostrarSeccion('dashboard')">Dashboard</button>
+    <button onclick="mostrarSeccion('proyecto')">Proyecto</button>
+    <button onclick="mostrarSeccion('historial')">Historial</button>
+</nav>
+
+<section id="dashboard" class="seccion activa">
+    <h2>Panel de Monitoreo en Tiempo Real</h2>
+
+    <div class="estado-card">
+        <h3>Estado Actual</h3>
+        <p id="estado">Sistema Activo - Sin Vapor</p>
+    </div>
+
+    <canvas id="grafica"></canvas>
+    
+</section>
+
+<section id="proyecto" class="seccion">
+    <h2>Información del Proyecto</h2>
+
+    <h3>Planteamiento del Problema</h3>
+    <p>
+        En los centros educativos existe el problema del uso de vapers en baños escolares,
+        afectando la salud y dificultando el control docente.
+    </p>
+
+    <h3>Objetivo</h3>
+    <p>
+        Desarrollar un sistema que detecte vapor en tiempo real y envíe alertas para prevenir
+        su uso dentro de la escuela.
+    </p>
+
+    <h3>Visión</h3>
+    <p>Crear escuelas más seguras y saludables mediante tecnología.</p>
+
+    <h3>Misión</h3>
+    <p>Detectar y alertar de manera rápida el uso de vapers en espacios cerrados.</p>
+
+    <h3>Valores</h3>
+    <ul>
+        <li>Responsabilidad</li>
+        <li>Innovación</li>
+        <li>Prevención</li>
+        <li>Cuidado de la Salud</li>
+    </ul>
+
+    <h3>Tecnologías Utilizadas</h3>
+    <ul>
+        <li>ESP32</li>
+        <li>Sensor MQ</li>
+        <li>Firebase</li>
+        <li>LEDs y Buzzer</li>
+        <li>Base de Datos en la Nube</li>
+    </ul>
+</section>
+
+<section id="historial" class="seccion">
+    <h2>Historial de Detecciones</h2>
+    <ul id="listaHistorial"></ul>
+</section>
+
+<footer>
+    <p>GLITEC 2026 - 5to A</p>
+</footer>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>
